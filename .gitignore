@@ -1,0 +1,49 @@
+# Node dependencies
+/node_modules/
+
+# Build output
+/dist/
+/build/
+
+# Vite / local cache
+/.vite/
+
+# Environment variables (local/private)
+.env
+.env.*.local
+.env.local
+
+# Editor/IDE
+/.idea/
+/.vscode/
+/.history/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+/coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.local
+
+# Optional: exclude build/test caches
+/.expo/
+.vscode-test/
+
+# Lockfiles are normally tracked for reproducible installs:
+# package-lock.json, yarn.lock, pnpm-lock.yaml  -> DO NOT ignore
+
+# NOTE: Do NOT add ".git" here. The .git directory is git metadata and
+# cannot/should not be ignored from within the repository.
