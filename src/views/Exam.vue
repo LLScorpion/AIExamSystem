@@ -126,7 +126,7 @@ const getExamData = async () => {
   try {
     const res = await getExamRecordById(route.params.id);
     examRecord.value = res.data;
-    console.log(examRecord.value);
+    
     // 检查考试状态，如果已完成则自动跳转到结果页面
     if (examRecord.value.status === 'COMPLETED' || examRecord.value.status === '已批阅') {
       ElMessage.warning({
@@ -161,9 +161,6 @@ const getExamData = async () => {
     remainingTime.value = totalTime.value;
     startTimer();
   } catch (error) {
-    console.error('加载考试信息失败:', error);
-    console.error('加载考试信息失败:', error);
-    console.error('加载考试信息失败:', error);
     console.error('加载考试信息失败:', error);
     ElMessage.error('加载考试信息失败，正在跳转到考试列表...');
     setTimeout(() => {

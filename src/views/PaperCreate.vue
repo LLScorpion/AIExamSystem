@@ -485,9 +485,7 @@ const handleManualSubmit = async () => {
     }
     router.push('/admin/paper-manage')
   } catch (error) {
-    console.log(error);
-    console.log("---------------");
-    ElMessage.error(isEditMode.value ? error.message : '创建失败')
+    ElMessage.error(isEditMode.value ? '更新失败' : '创建失败')
   }
 }
 

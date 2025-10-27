@@ -103,7 +103,7 @@ const updateStatus = async (paper, status) => {
     ElMessage.success(`试卷状态已更新为${getStatusText(status)}`)
     getPaperList()
   } catch (error) {
-    ElMessage.error(error.message)
+    ElMessage.error('更新状态失败')
   }
 }
 
@@ -114,7 +114,7 @@ const deletePaper = async (paper) => {
     ElMessage.success('试卷删除成功')
     await getPaperList()
   } catch (error) {
-    if (error !== 'cancel') ElMessage.error(error.message)
+    if (error !== 'cancel') ElMessage.error('删除失败')
   }
 }
 

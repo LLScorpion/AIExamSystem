@@ -3,8 +3,8 @@ import { ElMessage } from 'element-plus'
 
 // 创建axios实例
 const request = axios.create({
-  baseURL: 'http://localhost:8080', 
-  timeout: 100000, // 请求超时时间
+  baseURL: 'http://localhost:8081', 
+  timeout: 10000, // 请求超时时间
   headers: {
     'Content-Type': 'application/json'
   }
@@ -32,7 +32,7 @@ request.interceptors.response.use(
     
     // 如果返回的状态码不是200，说明接口有问题，应该提示错误
     if (res.code !== 200) {
-      //ElMessage.error(res.message || '请求失败')
+      ElMessage.error(res.message || '请求失败')
       return Promise.reject(new Error(res.message || '请求失败'))
     }
     
