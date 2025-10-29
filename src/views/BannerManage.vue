@@ -7,7 +7,7 @@
 
     <div class="banner-list">
       <el-table :data="bannerList" v-loading="loading" stripe>
-        <el-table-column prop="id" label="ID" width="80" />
+        <el-table-column prop="id" label="ID" width="50" />
         <el-table-column label="预览图" width="120">
           <template #default="scope">
             <el-image :src="scope.row.imageUrl" :preview-src-list="[scope.row.imageUrl]" fit="cover" style="width: 80px; height: 45px; border-radius: 4px;" :preview-teleported="true" />
@@ -23,7 +23,7 @@
           </template>
         </el-table-column>
         <el-table-column prop="createTime" label="创建时间" width="180" />
-        <el-table-column label="操作" width="200" fixed="right">
+        <el-table-column label="操作" width="240" fixed="right">
           <template #default="scope">
             <el-button size="small" @click="editBanner(scope.row)" icon="Edit">编辑</el-button>
             <el-button size="small" :type="scope.row.isActive ? 'warning' : 'success'" @click="toggleBannerStatus(scope.row)" icon="Switch">{{ scope.row.isActive ? '禁用' : '启用' }}</el-button>
